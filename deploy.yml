@@ -1,0 +1,3 @@
+target: /data/apps/blog/current
+post_deploy:
+  - blog-check

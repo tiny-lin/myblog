@@ -1,0 +1,6 @@
+{
+  "targets": ["/data/apps/blog/current"],
+  "hooks": ["blog-check"],
+  "required_hooks": ["blog-check"],
+  "required_files": ["index.html", "css/main.css", "js/boot.js"]
+}
