@@ -10,3 +10,4 @@ _multiconfig.yml
 # Local deployment and theme archives
 /public.tar.gz
 /themes/*.tar.gz
+/site.zip

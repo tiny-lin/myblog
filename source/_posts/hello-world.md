@@ -1,4 +1,6 @@
 ---
+date: 2023-12-10 20:16:23.031
+updated: 2023-12-10 21:21:03.556
 title: 如何使用hexo
 category: hexo
 excerpt: 简单明了的hexo部署方案
